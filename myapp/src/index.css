@@ -1,0 +1,9 @@
+
+.card{
+  background-color: black;
+  border-radius: 110px;
+  padding: 10px;
+  justify-content: space-around;
+  align-items: center;
+  object-fit: cover;
+}
